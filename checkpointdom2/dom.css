@@ -1,0 +1,27 @@
+body {
+    background-color: white;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+#color-box {
+    width: 250px;
+    height: 250px;
+    background-color: pink; 
+    border-radius: 20px;
+    margin: 20px auto;
+}
+
+#change-color-btn {
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    
+}
+
+#change-color-btn:hover {
+    background-color: rgb(187, 223, 131);
+}
